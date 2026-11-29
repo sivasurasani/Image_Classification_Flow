@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capsulevision"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["PyYAML"]
+
+[project.optional-dependencies]
+data = ["numpy", "Pillow", "openpyxl==3.1.5"]
+gpu = ["torch==2.6.0", "torchvision==0.21.0", "mambavision==1.2.0"]
+dev = ["pytest==9.2.0"]
+demo = ["streamlit==1.51.0", "matplotlib==3.10.7", "scikit-learn", "scipy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["gpu: requires a CUDA-enabled runtime"]

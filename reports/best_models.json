@@ -1,0 +1,216 @@
+{
+  "classes": {
+    "0": "angioectasia",
+    "1": "bleeding",
+    "2": "erosion",
+    "3": "erythema",
+    "4": "foreign body",
+    "5": "lymphangiectasia",
+    "6": "normal",
+    "7": "polyp",
+    "8": "ulcer",
+    "9": "worms"
+  },
+  "models": {
+    "mambavision_t": {
+      "accuracy": 0.9418100108476678,
+      "balanced_accuracy": 0.846961311871498,
+      "best_epoch": 15,
+      "checkpoint": "artifacts/runs/E2_mamba_ce_s2026/best.pt",
+      "checkpoint_sha256": "c9cab44b482d0145b3a1c96bae823f7e877f552acb708f8c92424d3ff4ab0ad5",
+      "epochs": 20,
+      "loss": "standard_ce",
+      "macro_auroc": 0.9925839231635557,
+      "macro_f1": 0.8507858573679161,
+      "model": "mambavision_t",
+      "parameters": 31159658,
+      "peak_allocated_bytes": 921096192,
+      "preprocessing": {
+        "interpolation": "bicubic",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 224,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E2_mamba_ce_s2026",
+      "seed": 2026,
+      "training_seconds": 10011.284670370002,
+      "val_loss": 0.277114608122289
+    },
+    "resnet50": {
+      "accuracy": 0.9332093599876027,
+      "balanced_accuracy": 0.8458435861624952,
+      "best_epoch": 16,
+      "checkpoint": "artifacts/runs/E3_resnet_weighted_s2026/best.pt",
+      "checkpoint_sha256": "13b73b91ba90f7d704b249487f2c644579b47266f1de79182c80215153af66c5",
+      "epochs": 21,
+      "loss": "inverse_frequency_ce",
+      "macro_auroc": 0.9822240269096539,
+      "macro_f1": 0.8380186980622378,
+      "model": "resnet50",
+      "parameters": 23528522,
+      "peak_allocated_bytes": 1227663360,
+      "preprocessing": {
+        "interpolation": "bilinear",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 232,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E3_resnet_weighted_s2026",
+      "seed": 2026,
+      "training_seconds": 3132.908641029,
+      "val_loss": 0.3574331597673714
+    }
+  },
+  "runs": [
+    {
+      "accuracy": 0.9369285603595227,
+      "balanced_accuracy": 0.82649465319498,
+      "best_epoch": 13,
+      "checkpoint": "artifacts/runs/E1_resnet_ce_s2026/best.pt",
+      "checkpoint_sha256": "2429601e0f22e6085cb6eabb5b8a3e2e76ca3a79618405a7f7a4d2d67df34f96",
+      "epochs": 18,
+      "loss": "standard_ce",
+      "macro_auroc": 0.9893010929019509,
+      "macro_f1": 0.8363637166679195,
+      "model": "resnet50",
+      "parameters": 23528522,
+      "peak_allocated_bytes": 1227662848,
+      "preprocessing": {
+        "interpolation": "bilinear",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 232,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E1_resnet_ce_s2026",
+      "seed": 2026,
+      "training_seconds": 2772.938505306,
+      "val_loss": 0.30122692289785435
+    },
+    {
+      "accuracy": 0.9418100108476678,
+      "balanced_accuracy": 0.846961311871498,
+      "best_epoch": 15,
+      "checkpoint": "artifacts/runs/E2_mamba_ce_s2026/best.pt",
+      "checkpoint_sha256": "c9cab44b482d0145b3a1c96bae823f7e877f552acb708f8c92424d3ff4ab0ad5",
+      "epochs": 20,
+      "loss": "standard_ce",
+      "macro_auroc": 0.9925839231635557,
+      "macro_f1": 0.8507858573679161,
+      "model": "mambavision_t",
+      "parameters": 31159658,
+      "peak_allocated_bytes": 921096192,
+      "preprocessing": {
+        "interpolation": "bicubic",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 224,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E2_mamba_ce_s2026",
+      "seed": 2026,
+      "training_seconds": 10011.284670370002,
+      "val_loss": 0.277114608122289
+    },
+    {
+      "accuracy": 0.9332093599876027,
+      "balanced_accuracy": 0.8458435861624952,
+      "best_epoch": 16,
+      "checkpoint": "artifacts/runs/E3_resnet_weighted_s2026/best.pt",
+      "checkpoint_sha256": "13b73b91ba90f7d704b249487f2c644579b47266f1de79182c80215153af66c5",
+      "epochs": 21,
+      "loss": "inverse_frequency_ce",
+      "macro_auroc": 0.9822240269096539,
+      "macro_f1": 0.8380186980622378,
+      "model": "resnet50",
+      "parameters": 23528522,
+      "peak_allocated_bytes": 1227663360,
+      "preprocessing": {
+        "interpolation": "bilinear",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 232,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E3_resnet_weighted_s2026",
+      "seed": 2026,
+      "training_seconds": 3132.908641029,
+      "val_loss": 0.3574331597673714
+    },
+    {
+      "accuracy": 0.9374709437470944,
+      "balanced_accuracy": 0.8475483773445024,
+      "best_epoch": 14,
+      "checkpoint": "artifacts/runs/E4_mamba_weighted_s2026/best.pt",
+      "checkpoint_sha256": "b00a13b56540d7319dd5e237c6277f81748e95d50f4174ec5d58c02560337901",
+      "epochs": 19,
+      "loss": "inverse_frequency_ce",
+      "macro_auroc": 0.9761717292542709,
+      "macro_f1": 0.8419973238284392,
+      "model": "mambavision_t",
+      "parameters": 31159658,
+      "peak_allocated_bytes": 921096704,
+      "preprocessing": {
+        "interpolation": "bicubic",
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "resize": 224,
+        "size": 224,
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "run_id": "E4_mamba_weighted_s2026",
+      "seed": 2026,
+      "training_seconds": 8644.161918337002,
+      "val_loss": 0.315307370603648
+    }
+  ]
+}

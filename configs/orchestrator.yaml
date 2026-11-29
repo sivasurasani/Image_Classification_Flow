@@ -1,0 +1,4 @@
+threshold: 0.70
+weights: [0.5, 0.5]
+require_calibrators: true
+abstention_label: Not Sure

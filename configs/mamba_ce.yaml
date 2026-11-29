@@ -1,0 +1,5 @@
+base: configs/project.yaml
+run_id: E2_mamba_ce_s2026
+model: mambavision_t
+loss: standard_ce
+micro_batch_size: 8

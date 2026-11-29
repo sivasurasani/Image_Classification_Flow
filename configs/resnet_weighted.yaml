@@ -1,0 +1,5 @@
+base: configs/project.yaml
+run_id: E3_resnet_weighted_s2026
+model: resnet50
+loss: inverse_frequency_ce
+micro_batch_size: 16

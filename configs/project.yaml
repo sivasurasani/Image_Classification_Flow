@@ -1,0 +1,22 @@
+seed: 2026
+classes_file: configs/classes.json
+normal_class_id: 6
+data:
+  root: data/raw
+  manifests_dir: data/manifests
+  audit_dir: data/audit
+  aliases_file: configs/data_aliases.yaml
+  preserve_official_splits: true
+  val_select_fraction: 0.80
+  val_calibrate_fraction: 0.20
+training:
+  image_size: 224
+  max_epochs: 25
+  early_stopping_patience: 5
+  monitor: val_select_macro_f1
+  effective_batch_size: 32
+  optimizer: adamw
+  learning_rate: 0.0001
+  weight_decay: 0.01
+  gradient_clip_norm: 1.0
+  num_workers: 2
