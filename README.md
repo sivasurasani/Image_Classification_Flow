@@ -18,6 +18,14 @@ population. Its results answer a separate question from the official
 benchmark. See the [official evaluation](reports/final_methodology.md)
 and [split integrity audit](reports/audit_summary.md).
 
+### Result figures
+
+![Randomized mixed-source comparison across three splits](reports/figures/randomized_test_comparison.png)
+
+- [Official validation and test confusion matrices](reports/figures/confusion_matrices.png)
+- [Per-class F1 and recall](reports/figures/test_per_class.png)
+- [Official test coverage and confidence](reports/figures/test_controller.png)
+
 ## Set up the environment
 
 Run from the repository root in Linux or WSL2. The preflight was developed

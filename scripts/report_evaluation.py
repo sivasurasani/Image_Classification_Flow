@@ -119,6 +119,32 @@ def training_distribution(selection):
     save(fig, "training_distribution")
 
 
+def randomized_comparison(summary):
+    conditions = [
+        ("resnet_ce", "ResNet-50 standard"),
+        ("resnet_weighted", "ResNet-50 weighted"),
+        ("mamba_ce", "MambaVision-T standard"),
+        ("mamba_weighted", "MambaVision-T weighted"),
+    ]
+    metrics = [("accuracy", "Overall accuracy"), ("balanced_accuracy", "Balanced accuracy"),
+               ("macro_f1", "Macro-F1")]
+    fig, axes = plt.subplots(1, 3, figsize=(12, 3.8), sharey=True, layout="constrained")
+    for ax, (metric, title) in zip(axes, metrics):
+        for index, (key, _) in enumerate(conditions):
+            result = summary[key][metric]
+            mean, spread = result["mean"] * 100, result["sample_std"] * 100
+            ax.errorbar(mean, index, xerr=spread, fmt="o", capsize=4,
+                        color="#205781" if index < 2 else "#8b4d15")
+            ax.annotate(f"{mean:.2f}", (mean, index), xytext=(0, 9),
+                        textcoords="offset points", ha="center", fontsize=9)
+        ax.set(title=title, xlabel="Score (%)", xlim=(79, 97))
+        ax.grid(axis="x", alpha=0.25)
+    axes[0].set(yticks=range(len(conditions)), yticklabels=[label for _, label in conditions],
+                ylim=(3.55, -0.55))
+    fig.suptitle("Randomized mixed-source tests — mean ± sample SD across 3 splits")
+    save(fig, "randomized_test_comparison")
+
+
 if __name__ == "__main__":
     OUTPUT.mkdir(parents=True, exist_ok=True)
     selection = read_json(SELECTION)
@@ -129,3 +155,6 @@ if __name__ == "__main__":
     confusion_matrices(selection["models"], test, selection["classes"])
     class_comparison(selection, test)
     training_distribution(selection)
+    randomized_summary = Path("artifacts/randomized-experiments/summary.json")
+    if randomized_summary.is_file():
+        randomized_comparison(read_json(randomized_summary))
